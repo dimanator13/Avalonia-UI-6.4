@@ -15,6 +15,54 @@
         <vm:MainWindowViewModel/>
     </Design.DataContext>
 
-    
+    <Border BorderBrush="Gray" BorderThickness="1" Margin="10">
+        <Grid RowDefinitions="Auto, Auto, Auto, *, Auto, Auto">
+            <Border Grid.Row="0" BorderBrush="Gray" BorderThickness="1" Padding="10">
+                <StackPanel Orientation="Horizontal" Spacing="10">
+                    <TextBlock Text="New Task:" VerticalAlignment="Center"/>
+                    <TextBox/>
+                    <Button Content="Add"/>
+                </StackPanel>
+            </Border>
+            <Border Grid.Row="1" BorderBrush="Gray" BorderThickness="1" Padding="10">
+                <StackPanel Orientation="Horizontal" Spacing="10">
+                    <TextBlock Text="Search:" VerticalAlignment="Center"/>
+                    <TextBox/>
+                </StackPanel>
+            </Border>
+            <Border Grid.Row="2" BorderBrush="Gray" BorderThickness="1" Padding="10">
+                <StackPanel Spacing="10">
+                    <TextBlock Text="Filter:"/>
+                    <StackPanel Spacing="10">
+                        <CheckBox Content="All"/>
+                        <CheckBox Content="Active"/>
+                        <CheckBox Content="Completed"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+            <Border Grid.Row="3" BorderBrush="Gray" BorderThickness="1" Padding="10">
+                <StackPanel>
+                    <TextBlock Text="List:"/>
+                    <!-- List -->
+                </StackPanel>
+            </Border>
+            <Border Grid.Row="4" BorderBrush="Gray" BorderThickness="1" Padding="10">
+                <StackPanel Orientation="Horizontal" Spacing="10">
+                    <TextBlock Text="All:" VerticalAlignment="Center"/>
+                    <TextBlock Text=" "/>
+                    <TextBlock Text="Active:" VerticalAlignment="Center"/>
+                    <TextBlock Text=" "/>
+                    <TextBlock Text="Completed:" VerticalAlignment="Center"/>
+                    <TextBlock Text=" "/>
+                </StackPanel>
+            </Border>
+            <Border Grid.Row="5" BorderBrush="Gray" BorderThickness="1" Padding="10">
+                <StackPanel Orientation="Horizontal" Spacing="10">
+                    <Button Content="Delete"/>
+                    <Button Content="Make completed"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Border>
 
 </Window>
